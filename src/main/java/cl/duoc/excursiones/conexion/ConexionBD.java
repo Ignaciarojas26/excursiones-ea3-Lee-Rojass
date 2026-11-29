@@ -15,12 +15,12 @@ public class ConexionBD {
     // EA3: completa los datos de conexión de tu laboratorio.
     //
     //   Formato de URL según el motor:
-    //     MySQL  -> jdbc:mysql://<servidor>:<puerto>/<base_de_datos>
+    //     MySQL  -> jdbc:mysql://<servidor>:<3306>/<base_de_datos>
     //     Oracle -> jdbc:oracle:thin:@<servidor>:<puerto>/<servicio>
     // =====================================================================
-    private static final String URL = "";
-    private static final String USUARIO = "";
-    private static final String CLAVE = "";
+    private static final String URL = "jdb:mysql://<localhost>:<3306>/<excursiones>";
+    private static final String USUARIO = "Doremi";
+    private static final String CLAVE = "Doremi";
 
     private ConexionBD() {
     }
