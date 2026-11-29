@@ -7,7 +7,7 @@ import java.sql.SQLException;
 /**
  * Reúne los datos de conexión a la base de datos y entrega conexiones.
  * Ninguna otra clase debe contener estos datos.
- * lalala
+ * lalaqla
  */
 public class ConexionBD {
 
