@@ -3,7 +3,7 @@ package cl.duoc.excursiones.dao;
 import cl.duoc.excursiones.model.Excursion;
 import cl.duoc.excursiones.model.Kayak;
 import cl.duoc.excursiones.model.Trekking;
-// Asegúrate de que este import apunte al paquete correcto de tu clase de conexión
+// Asegúratse de que este import apunte al paquete correcto de tu clase de conexión
 import cl.duoc.excursiones.conexion.ConexionBD;
 
 import java.sql.Connection;
