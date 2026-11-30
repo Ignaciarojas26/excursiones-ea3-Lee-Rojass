@@ -18,9 +18,13 @@ public class ConexionBD {
     //     MySQL  -> jdbc:mysql://<servidor>:<3306>/<base_de_datos>
     //     Oracle -> jdbc:oracle:thin:@<servidor>:<puerto>/<servicio>
     // =====================================================================
-    private static final String URL = "jdb:mysql://<localhost>:<3306>/<excursiones>";
-    private static final String USUARIO = "Doremi";
-    private static final String CLAVE = "Doremi";
+
+    private static final String URL = "jdb:mysql://localhost:3306/excursiones";
+    private static final String USUARIO = "root";
+    private static final String CLAVE = "root";
+
+    
+
 
     private ConexionBD() {
     }
